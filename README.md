@@ -4,7 +4,7 @@ An investigative game developed as the final project for the Digital Games degre
 
 ## Play / Demo
 
-Available on itch.io: <cola aqui o link completo do itch.io>
+Available on itch.io: https://blue-spectrum.itch.io/blue-spectrum-investigation
 
 ## Repository contents
 
